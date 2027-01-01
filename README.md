@@ -1,20 +1,40 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.gif">
-    <img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.gif" width="100%" alt="Two hands made of black and white pixels, reaching for each other">
-  </picture>
-</p>
+<a href="mailto:hi@vedansh.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/hello-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/hello-light.gif" width="100%" alt="Two pixel hands play catch with a spark. It turns into the things I have built, then into my address: hi@vedansh.cv"></picture></a>
 
-### Hi, I'm Vedansh
+### I'm Vedansh, a builder PM.
 
-A builder PM. I work on voice agents at Paytm, and build my own things the rest of the time.
+By day I'm in product at Paytm, on voice agents, conversational AI and evals. That work stays at work.
 
-- **[Semiconductor](https://semiconductor.vedansh.cv)**: conduct an orchestra with your webcam
-- **[Clawdbar](https://clawdbar.vedansh.cv)**: Claude Code on the MacBook Touch Bar
-- **[agentsys](https://github.com/theDeviser/agentsys)**: coding agents that hand each other work
-- **[Capture Kit](https://github.com/theDeviser/capture-kit)**: a live web page, turned into Figma layers
-- **[Relay](https://vedansh.cv/relay.html)**: workshops where every screen follows the host
+This is my own corner. A question gets stuck in my head, and I build until it lets go.
 
-[Website](https://vedansh.cv) · [All my links](https://vedansh.cv/links) · [Let's talk](https://cal.com/vedansh-tripathi)
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://semiconductor.vedansh.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/semiconductor-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/semiconductor-light.gif" width="100%" alt="A small conductor beats time and five players answer"></picture></a>
+<br><b><a href="https://semiconductor.vedansh.cv">Semiconductor</a></b><br><sub>Conduct an orchestra with your bare hands</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://clawdbar.vedansh.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/clawdbar-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/clawdbar-light.gif" width="100%" alt="The Touch Bar asks for permission and a finger taps yes"></picture></a>
+<br><b><a href="https://clawdbar.vedansh.cv">Clawdbar</a></b><br><sub>Claude Code, living in the Touch Bar</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/theDeviser/agentsys"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/agentsys-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/agentsys-light.gif" width="100%" alt="Three agents pass one piece of work along, even when one drops out"></picture></a>
+<br><b><a href="https://github.com/theDeviser/agentsys">agentsys</a></b><br><sub>When one agent stops, another picks up</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/theDeviser/capture-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/capture-kit-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/capture-kit-light.gif" width="100%" alt="A piece of a web page lifts out, still in layers"></picture></a>
+<br><b><a href="https://github.com/theDeviser/capture-kit">Capture Kit</a></b><br><sub>Lift any live web page into Figma</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://vedansh.cv/relay.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/relay-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/relay-light.gif" width="100%" alt="Four small screens follow one big screen"></picture></a>
+<br><b><a href="https://vedansh.cv/relay.html">Relay</a></b><br><sub>One host, and every screen keeps up</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://vedansh.cv/elevators.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/elevators-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/elevators-light.gif" width="100%" alt="Four lifts, one out of order, and a queue that grows"></picture></a>
+<br><b><a href="https://vedansh.cv/elevators.html">Elevators</a></b><br><sub>One lift broke. I learned operating systems</sub>
+</td>
+</tr>
+</table>
+
+Say **[hi@vedansh.cv](mailto:hi@vedansh.cv)**, or wander around **[vedansh.cv](https://vedansh.cv)**.
