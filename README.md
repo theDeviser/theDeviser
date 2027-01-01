@@ -1,7 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.svg">
-    <img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.svg" width="100%" alt="Two hands made of black and white pixels, reaching for each other">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.gif">
+    <img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.gif" width="100%" alt="Two hands made of black and white pixels, reaching for each other">
   </picture>
 </p>
 
