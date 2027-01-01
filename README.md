@@ -40,3 +40,5 @@ This is my own corner. A question gets stuck in my head, and I build until it le
 </table>
 
 Say **[hi@vedansh.cv](mailto:hi@vedansh.cv)**, or wander around **[vedansh.cv](https://vedansh.cv)**.
+
+<a href="https://clawdbar.vedansh.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/credit-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/credit-light.gif" width="498" alt="Made with Claude and love for AI"></picture></a>
