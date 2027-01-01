@@ -2,7 +2,9 @@
 
 ### Hi, I'm Vedansh
 
-A builder PM. By day I'm in product at Paytm, on voice agents, conversational AI and evals. That work stays at work.
+**A builder PM. I don't just use AI, I build with it.**
+
+By day I'm in product at Paytm, on voice agents, conversational AI and evals. That work stays at work.
 
 This is my own corner. A question gets stuck in my head, and I build until it lets go.
 
