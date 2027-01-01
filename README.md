@@ -1,8 +1,8 @@
 <a href="mailto:hi@vedansh.cv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/hello-dark.gif"><img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/art/hello-light.gif" width="100%" alt="Two pixel hands play catch with a spark. It turns into the things I have built, then into my address: hi@vedansh.cv"></picture></a>
 
-### I'm Vedansh, a builder PM.
+### Hi, I'm Vedansh
 
-By day I'm in product at Paytm, on voice agents, conversational AI and evals. That work stays at work.
+A builder PM. By day I'm in product at Paytm, on voice agents, conversational AI and evals. That work stays at work.
 
 This is my own corner. A question gets stuck in my head, and I build until it lets go.
 
