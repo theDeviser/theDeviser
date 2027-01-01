@@ -1,16 +1,18 @@
-### Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-dark.svg">
+    <img src="https://raw.githubusercontent.com/theDeviser/theDeviser/main/hands-light.svg" width="100%" alt="Two hands made of black and white pixels, reaching for each other">
+  </picture>
+</p>
 
-<!--
-**theDeviser/theDeviser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Vedansh
 
-Here are some ideas to get you started:
+A builder PM. I work on voice agents at Paytm, and build my own things the rest of the time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Semiconductor](https://semiconductor.vedansh.cv)**: conduct an orchestra with your webcam
+- **[Clawdbar](https://clawdbar.vedansh.cv)**: Claude Code on the MacBook Touch Bar
+- **[agentsys](https://github.com/theDeviser/agentsys)**: coding agents that hand each other work
+- **[Capture Kit](https://github.com/theDeviser/capture-kit)**: a live web page, turned into Figma layers
+- **[Relay](https://vedansh.cv/relay.html)**: workshops where every screen follows the host
+
+[Website](https://vedansh.cv) · [All my links](https://vedansh.cv/links) · [Let's talk](https://cal.com/vedansh-tripathi)
